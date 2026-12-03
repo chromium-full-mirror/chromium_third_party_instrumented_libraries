@@ -17,17 +17,17 @@ deps = {
       'objects': [
           # msan-chained-origins-resolute-lib
           {
-              'object_name': '182c261d2c03b8b973929b8acbadaeb838883245f69fbaa07eee011a902a2fa5',
-              'sha256sum': '182c261d2c03b8b973929b8acbadaeb838883245f69fbaa07eee011a902a2fa5',
-              'size_bytes': 586254578,
-              'generation': 1794707656092681,
+              'object_name': 'cceb880da15e037683c87f5a9e5014ca398b51b92cdb72848d156330adadcae1',
+              'sha256sum': 'cceb880da15e037683c87f5a9e5014ca398b51b92cdb72848d156330adadcae1',
+              'size_bytes': 586957830,
+              'generation': 1796295929952698,
           },
           # msan-no-origins-resolute-lib
           {
-              'object_name': '03a9297e9e14b3dfd0f8da44ef760c0e6319727656b4062e212be7debaaea297',
-              'sha256sum': '03a9297e9e14b3dfd0f8da44ef760c0e6319727656b4062e212be7debaaea297',
-              'size_bytes': 562614137,
-              'generation': 1794707666528524,
+              'object_name': '0d0bd432b3a8581db70d11dd0550577e89c004ae480bbe86c7669febf2f1dae6',
+              'sha256sum': '0d0bd432b3a8581db70d11dd0550577e89c004ae480bbe86c7669febf2f1dae6',
+              'size_bytes': 563154248,
+              'generation': 1796295936404532,
           },
       ],
   },

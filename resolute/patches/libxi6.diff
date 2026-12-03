@@ -9,3 +9,15 @@ diff --color -rupN libxi-1.7.10/src/XIQueryDevice.c libxi-1.7.10.new/src/XIQuery
          ptr += copy_classes(lib, (xXIAnyInfo*)ptr, &nclasses);
          /* We skip over unused classes */
          lib->num_classes = nclasses;
+diff --color -rupN libxi-1.8.2/src/XExtInt.c libxi-1.8.2.new/src/XExtInt.c
+--- libxi-1.8.2/src/XExtInt.c	2024-09-05 00:00:00.000000000 +0000
++++ libxi-1.8.2.new/src/XExtInt.c	2026-12-03 00:00:00.000000000 +0000
+@@ -1791,7 +1791,7 @@ copy_classes(XIDeviceInfo* to, xXIAnyInf
+                     cls_lib->num_keycodes = cls_wire->num_keycodes;
+                     cls_lib->keycodes = next_block(&ptr_lib, keycodes_size);
+                     memcpy(cls_lib->keycodes, &cls_wire[1],
+-                            cls_lib->num_keycodes);
++                            cls_lib->num_keycodes * sizeof(CARD32));
+ 
+                     to->classes[cls_idx++] = any_lib;
+                     break;
